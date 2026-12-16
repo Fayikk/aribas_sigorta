@@ -1,0 +1,16 @@
+{
+  "name": "aribas-sigorta-web-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sigorta şirketi web sitesi – tasarım ve fonksiyon demosu (statik site + API fonksiyonları)",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/build.js && node scripts/dev.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
+}
